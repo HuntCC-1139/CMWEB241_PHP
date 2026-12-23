@@ -1,0 +1,8 @@
+# Local database credentials and access logs (never commit)
+galleryDBaccess.php
+projectDB.php
+.env
+.env.*
+**/authorized.txt
+**/unauthorized.txt
+*.log
